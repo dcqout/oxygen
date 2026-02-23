@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "oxygen",
+	"version": "${version}",
+	"name": "Oxygen+",
+	"description": "A more interesting experience underwater!",
+	"authors": [
+		"Dcqout"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/oxygen+",
+		"sources": "https://github.com/dcqout/oxygen"
+	},
+	"license": "MPL-2.0",
+	"icon": "assets/oxygen/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dcq.oxy.Oxygen"
+		]
+	},
+	"mixins": [
+		"oxygen.mixins.json",
+		{
+			"config": "oxygen_client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
